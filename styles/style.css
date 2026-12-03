@@ -209,6 +209,7 @@ ol {
   flex-grow: 1;
   align-self: stretch;
   gap: 26px;
+  min-inline-size: 0;
 }
 
 .title {
